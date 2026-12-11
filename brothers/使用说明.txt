@@ -1,0 +1,11 @@
+深圳牛马集团 · 八人奶蛙圣诞祝福
+
+HTML 在线版：https://niuzipai-gif.github.io/naifrog-christmas/brothers/
+纯奶蛙版：https://niuzipai-gif.github.io/naifrog-christmas/
+
+点“点名送祝福”选择兄弟，也可开启摄像头：张掌散开、握拳聚树、捏合接住祝福。
+点“播放全员祝福”会依次展示八个人的完整祝福。
+视频版在 video/eight-brothers-christmas.mp4。
+
+电脑本地预览：装有 Python 3 时，在本目录运行 python -m http.server 5189 --bind 127.0.0.1，再用浏览器打开 http://127.0.0.1:5189/ 。
+微信请使用上面的 HTTPS 在线链接。
